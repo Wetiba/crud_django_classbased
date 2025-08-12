@@ -1,7 +1,7 @@
-# Django CRUD Application (Function-Based Views + Bootstrap UI)
+# Django CRUD Application (Class-Based Views + Bootstrap UI)
 
 A simple **CRUD** (Create, Read, Update, Delete) application built with **Django** and styled using **Bootstrap 5**.  
-This project uses **Function-Based Views (FBVs)** and includes pagination, flash messages, and image upload support.
+This project uses **Class-Based Views (FBVs)** and includes pagination, flash messages, and image upload support.
 
 ---
 
@@ -24,4 +24,4 @@ This project uses **Function-Based Views (FBVs)** and includes pagination, flash
 
 ---
 
-## Project Structure
+
