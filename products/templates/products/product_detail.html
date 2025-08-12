@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+  <div class="row">
+    <div class="col-md-6">
+      {% if object.image %}
+        <img src="{{ object.image.url }}" class="img-fluid rounded">
+      {% endif %}
+    </div>
+    <div class="col-md-6">
+      <h2>{{ object.name }}</h2>
+      <p>{{ object.description }}</p>
+      <p><strong>${{ object.price }}</strong></p>
+      <a class="btn btn-warning" href="{% url 'product-update' object.pk %}">Edit</a>
+      <a class="btn btn-danger" href="{% url 'product-delete' object.pk %}">Delete</a>
+      <a class="btn btn-secondary" href="{% url 'product-list' %}">Back</a>
+    </div>
+  </div>
+{% endblock %}
